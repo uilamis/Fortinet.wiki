@@ -1,3 +1,22 @@
+## Customização do perfil
+
+### Antivirus para acesso internet
+
+config antivirus profile
+
+(profile) # _edit nome_do_perfil_
+
+set inspection-mode proxy
+
+
+### Antivirus para acesso a rede governo, servidores (SMB)
+
+config antivirus profile
+
+(profile) # _edit nome_do_perfil_
+
+set inspection-mode flow-based
+
 ## Habilitar Heuristica no AV
 
 config antivirus heuristic
