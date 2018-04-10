@@ -172,6 +172,16 @@ It is highly recommended to advertise the SSID. It makes it easier for customers
 _https://docs.fortinet.com/uploaded/files/1954/Best_Practices_52.pdf_
 
 
+## Caso o AP esteja conectado a porta de um FortiSwitch:
+
+_Logar no Switch onde está o AP e habilitar o Flow Control_
+
+S548DN4K16000360 # config switch physical-port
+
+S548DN4K16000360 (physical-port) # edit port9
+
+S548DN4K16000360 (port9) # set flow-control both
+
 
 ## Features sendo estudadas para aplicação:
 
