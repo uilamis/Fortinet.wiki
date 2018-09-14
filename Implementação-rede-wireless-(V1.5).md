@@ -8,7 +8,7 @@ config wireless-controller vap
 
 edit nome_do_ssid
 
-set broadcast-suppression: dhcp-up dhcp-down dhcp-starvation arp-known arp-unknown arp-reply arp-poison arp-proxy netbios-ns netbios-ds ipv6
+set broadcast-suppression: dhcp-up dhcp-down dhcp-starvation netbios-ns netbios-ds ipv6
 
 end
 
