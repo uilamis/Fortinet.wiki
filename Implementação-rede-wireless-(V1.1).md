@@ -160,7 +160,7 @@ config radio-2
 set darrp enable 
 
 end 
-
+set handoff-roaming enable
 end
 
 
