@@ -12,7 +12,7 @@ set broadcast-suppression: dhcp-up dhcp-down dhcp-starvation arp-known arp-unkno
 
 end
 
-
+Obs: não fazer supressão do ARP
 
 ## Multicast to unicast conversion
  
