@@ -8,12 +8,12 @@
  
 # Configure the rule, point the rule to the scheme you just created
 
-# config authentication rule
-# edit proxy_auth
-# new entry 'regrasso' added
-# set status enable
-# set protocol http
-# set srcaddr all
-# set sso-auth-method proxy_auth
-# next
-# end
+### config authentication rule
+### edit proxy_auth
+### new entry 'regrasso' added
+### set status enable
+### set protocol http
+### set srcaddr all
+### set sso-auth-method proxy_auth
+### next
+### end
