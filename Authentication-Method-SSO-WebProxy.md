@@ -1,10 +1,10 @@
-## ****** Configure authentication scheme first ******
+# ****** Configure authentication scheme first ******
 
-# config authentication scheme
-# edit proxy_auth
-# new entry 'novosso' added
-# set method fsso
-# end
+### config authentication scheme
+### edit proxy_auth
+### new entry 'novosso' added
+### set method fsso
+### end
  
 ****** Configure the rule, point the rule to the scheme you just created ******
 
